@@ -1,5 +1,6 @@
 // Online Java Compiler (Editor)
 // Write and run Java online using this editor.
+//pivot element is an element which has equal sum on both sides
 import java.util.*;
 public class demo {
     public static void main(String[] args) {
